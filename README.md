@@ -36,6 +36,20 @@
 
 ---
 
+### 🏆 Highlights
+
+- ✅ **3 merged PRs** in widely used Python tools: pylint, pipenv (PyPA) and khal
+- 🔍 **17 merged or in-review PRs** across 7 open-source projects, each with regression tests
+- 👍 **3 PRs approved** in review at ActivityWatch, one after a requested follow-up change
+- 🏢 PRs in review at **LibCST** (Meta/Instagram) with Meta's CLA signed, plus **hatch** (PyPA) and **moto**
+
+<p>
+  <a href="https://github.com/ayyan-bhatti?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="64" alt="Pull Shark achievement"/></a>
+  <a href="https://github.com/ayyan-bhatti?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="64" alt="Pair Extraordinaire achievement"/></a>
+</p>
+
+---
+
 ### 🌍 Open Source Contributions
 
 Every PR fixes a reported bug and ships with regression tests. Status badges update live.
@@ -58,7 +72,7 @@ Every PR fixes a reported bug and ships with regression tests. Status badges upd
 | [**hatch**](https://github.com/pypa/hatch) ![stars](https://img.shields.io/github/stars/pypa/hatch?style=flat-square&label=%E2%98%85) | [Re-sync locked environments after their lock file changes](https://github.com/pypa/hatch/pull/2532) | ![state](https://img.shields.io/github/pulls/detail/state/pypa/hatch/2532?style=flat-square&label=) |
 | [**moto**](https://github.com/getmoto/moto) ![stars](https://img.shields.io/github/stars/getmoto/moto?style=flat-square&label=%E2%98%85) | [ECS: sort and pagination in `list_task_definitions()`](https://github.com/getmoto/moto/pull/10702) | ![state](https://img.shields.io/github/pulls/detail/state/getmoto/moto/10702?style=flat-square&label=) |
 | [**moto**](https://github.com/getmoto/moto) ![stars](https://img.shields.io/github/stars/getmoto/moto?style=flat-square&label=%E2%98%85) | [SecretsManager: `IncludeDeprecated` and pagination in `list_secret_version_ids()`](https://github.com/getmoto/moto/pull/10703) | ![state](https://img.shields.io/github/pulls/detail/state/getmoto/moto/10703?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/activitywatch) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | 8 fixes and features across the web UI, server, core library and tray app (list below) | ![approved](https://img.shields.io/badge/2_approved-2EA44F?style=flat-square) |
+| [**ActivityWatch**](https://github.com/ActivityWatch/activitywatch) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | 8 fixes and features across the web UI, server, core library and tray app (list below) | ![approved](https://img.shields.io/badge/3_approved-2EA44F?style=flat-square) |
 
 <details>
 <summary><b>ActivityWatch PRs</b></summary>
