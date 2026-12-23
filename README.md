@@ -2,51 +2,77 @@
 <h3 align="center">Full-stack developer · React, Next.js, Node.js & Python · Open-source contributor</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=61DAFB&center=true&vCenter=true&width=640&lines=Building+with+React.js+%26+Next.js;Node.js+%2B+Python+APIs;Contributing+to+pipenv%2C+hatch+%26+pylint;WebGL+%2F+Three.js+%2F+GSAP+enthusiast;Currently+shipping+at+Bit+Biased+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=61DAFB&center=true&vCenter=true&width=640&lines=Open+to+full-stack+%26+frontend+roles;React.js+%2F+Next.js+%2B+Node.js+%2F+Python;Merged+fixes+in+pylint%2C+pipenv+%26+khal;WebGL+%2F+Three.js+%2F+GSAP+enthusiast" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://ayyans-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/muhammad-ayyan-5a014a245"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:ayyanjpf@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Open_to_work-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Open to work"/>
+  <a href="mailto:ayyanjpf@gmail.com?subject=Role%20opportunity"><img src="https://img.shields.io/badge/Open_to_work-Hire_me-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Open to work"/></a>
 </p>
+
+> **🟢 Available now** for full-time, contract or remote roles as a full-stack or frontend developer (React, Next.js, Node.js, Python). The fastest way to reach me is [ayyanjpf@gmail.com](mailto:ayyanjpf@gmail.com?subject=Role%20opportunity).
 
 ---
 
 ### 🚀 About Me
 
-- 🔭 Currently building production features at **[Bit Biased AI](https://bitbiased.ai)**
-- 🎯 Previously frontend engineering at **Wizrdo AI**, and before that sole technical owner of an ecommerce platform, end to end
-- 💻 1+ year shipping React.js / Next.js interfaces backed by Node.js & Python APIs across MongoDB, MySQL, and Supabase
-- 🐍 Contributing bug fixes to Python open source: pylint, khal, pipenv, hatch, ActivityWatch, LibCST and moto
-- 🎨 I like giving products a cinematic edge with WebGL, Three.js, and GSAP-driven motion when the product calls for it
+- 💻 1+ year shipping React.js / Next.js interfaces backed by Node.js & Python APIs across MongoDB, MySQL and Supabase
+- 🐍 Merged bug fixes in **pylint**, **pipenv** (PyPA) and **khal**, with PRs in review at **LibCST** (Meta/Instagram), **hatch** (PyPA), **moto** and **ActivityWatch**
 - 📈 Built automation pipelines that cut manual client processing by 40%
+- 🎨 I like giving products a cinematic edge with WebGL, Three.js and GSAP-driven motion when the product calls for it
 - 🌱 Pursuing a BS in Software Engineering at FAST NUCES, Faisalabad
+
+---
+
+### 💼 Experience
+
+- **Bit Biased AI**: built production features (previous role)
+- **8x Social**: one-month engagement
+- **International client** (contract): two months of client work
+- **Wizrdo AI**: frontend engineering
+- **Ecommerce platform**: sole technical owner, end to end
 
 ---
 
 ### 🌍 Open Source Contributions
 
+Every PR fixes a reported bug and ships with regression tests. Status badges update live.
+
+**Merged**
+
 | Project | Contribution | Status |
 | --- | --- | --- |
 | [**pylint**](https://github.com/pylint-dev/pylint) ![stars](https://img.shields.io/github/stars/pylint-dev/pylint?style=flat-square&label=%E2%98%85) | [Fix `bad-dunder-name` false positives for `__prepare__`, `__mro_entries__`, `__buffer__` and more](https://github.com/pylint-dev/pylint/pull/11793) | ![state](https://img.shields.io/github/pulls/detail/state/pylint-dev/pylint/11793?style=flat-square&label=) |
-| [**khal**](https://github.com/pimutils/khal) ![stars](https://img.shields.io/github/stars/pimutils/khal?style=flat-square&label=%E2%98%85) | [Default `datetimeformat` to `dateformat` and `timeformat`](https://github.com/pimutils/khal/pull/1502) | ![state](https://img.shields.io/github/pulls/detail/state/pimutils/khal/1502?style=flat-square&label=) |
 | [**pipenv**](https://github.com/pypa/pipenv) ![stars](https://img.shields.io/github/stars/pypa/pipenv?style=flat-square&label=%E2%98%85) | [Verify locked hashes of local wheels on `install --deploy`](https://github.com/pypa/pipenv/pull/6927) | ![state](https://img.shields.io/github/pulls/detail/state/pypa/pipenv/6927?style=flat-square&label=) |
-| [**hatch**](https://github.com/pypa/hatch) ![stars](https://img.shields.io/github/stars/pypa/hatch?style=flat-square&label=%E2%98%85) | [Re-sync locked environments after their lock file changes](https://github.com/pypa/hatch/pull/2532) | ![state](https://img.shields.io/github/pulls/detail/state/pypa/hatch/2532?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/aw-core) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | [Reject category names that aren't lists of strings](https://github.com/ActivityWatch/aw-core/pull/236) | ![state](https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-core/236?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/aw-core) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | [Make `Event.__ne__` consistent with `__eq__`](https://github.com/ActivityWatch/aw-core/pull/237) | ![state](https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-core/237?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/aw-qt) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | [Kill a module that ignores the stop signal, so Quit can't hang](https://github.com/ActivityWatch/aw-qt/pull/180) | ![state](https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-qt/180?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/aw-webui) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | [Say where category scores are shown, in every language](https://github.com/ActivityWatch/aw-webui/pull/1491) | ![state](https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-webui/1491?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/aw-webui) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | [Combine Top Bucket Data across devices by bucket prefix](https://github.com/ActivityWatch/aw-webui/pull/1490) | ![state](https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-webui/1490?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/aw-webui) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | [Show the calculated default priority in the category editor](https://github.com/ActivityWatch/aw-webui/pull/1489) | ![state](https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-webui/1489?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/aw-webui) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | [Keep the period date when the day start has seconds](https://github.com/ActivityWatch/aw-webui/pull/1481) | ![state](https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-webui/1481?style=flat-square&label=) |
-| [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Compare identifiers after NFKC normalization in scope analysis](https://github.com/Instagram/LibCST/pull/1518) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1518?style=flat-square&label=) |
-| [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Treat `match` pattern captures as assignments in scope analysis](https://github.com/Instagram/LibCST/pull/1517) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1517?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/aw-server) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | [Key the query cache on query name and time zone offset](https://github.com/ActivityWatch/aw-server/pull/282) | ![state](https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-server/282?style=flat-square&label=) |
+| [**khal**](https://github.com/pimutils/khal) ![stars](https://img.shields.io/github/stars/pimutils/khal?style=flat-square&label=%E2%98%85) | [Default `datetimeformat` to `dateformat` and `timeformat`](https://github.com/pimutils/khal/pull/1502) | ![state](https://img.shields.io/github/pulls/detail/state/pimutils/khal/1502?style=flat-square&label=) |
+
+**In review**
+
+| Project | Contribution | Status |
+| --- | --- | --- |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Fix scope of decorators and parameter defaults of generic functions](https://github.com/Instagram/LibCST/pull/1507) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1507?style=flat-square&label=) |
+| [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Treat `match` pattern captures as assignments in scope analysis](https://github.com/Instagram/LibCST/pull/1517) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1517?style=flat-square&label=) |
+| [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Compare identifiers after NFKC normalization in scope analysis](https://github.com/Instagram/LibCST/pull/1518) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1518?style=flat-square&label=) |
+| [**hatch**](https://github.com/pypa/hatch) ![stars](https://img.shields.io/github/stars/pypa/hatch?style=flat-square&label=%E2%98%85) | [Re-sync locked environments after their lock file changes](https://github.com/pypa/hatch/pull/2532) | ![state](https://img.shields.io/github/pulls/detail/state/pypa/hatch/2532?style=flat-square&label=) |
 | [**moto**](https://github.com/getmoto/moto) ![stars](https://img.shields.io/github/stars/getmoto/moto?style=flat-square&label=%E2%98%85) | [ECS: sort and pagination in `list_task_definitions()`](https://github.com/getmoto/moto/pull/10702) | ![state](https://img.shields.io/github/pulls/detail/state/getmoto/moto/10702?style=flat-square&label=) |
 | [**moto**](https://github.com/getmoto/moto) ![stars](https://img.shields.io/github/stars/getmoto/moto?style=flat-square&label=%E2%98%85) | [SecretsManager: `IncludeDeprecated` and pagination in `list_secret_version_ids()`](https://github.com/getmoto/moto/pull/10703) | ![state](https://img.shields.io/github/pulls/detail/state/getmoto/moto/10703?style=flat-square&label=) |
+| [**ActivityWatch**](https://github.com/ActivityWatch/activitywatch) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | 8 fixes and features across the web UI, server, core library and tray app (list below) | ![approved](https://img.shields.io/badge/2_approved-2EA44F?style=flat-square) |
+
+<details>
+<summary><b>ActivityWatch PRs</b></summary>
+<ul>
+  <li><img src="https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-webui/1481?style=flat-square&label=" alt="state"/> <code>aw-webui</code> <a href="https://github.com/ActivityWatch/aw-webui/pull/1481">Keep the period date when the day start has seconds</a></li>
+  <li><img src="https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-webui/1489?style=flat-square&label=" alt="state"/> <code>aw-webui</code> <a href="https://github.com/ActivityWatch/aw-webui/pull/1489">Show the calculated default priority in the category editor</a></li>
+  <li><img src="https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-webui/1490?style=flat-square&label=" alt="state"/> <code>aw-webui</code> <a href="https://github.com/ActivityWatch/aw-webui/pull/1490">Combine Top Bucket Data across devices by bucket prefix</a></li>
+  <li><img src="https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-webui/1491?style=flat-square&label=" alt="state"/> <code>aw-webui</code> <a href="https://github.com/ActivityWatch/aw-webui/pull/1491">Say where category scores are shown, in every language</a></li>
+  <li><img src="https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-server/282?style=flat-square&label=" alt="state"/> <code>aw-server</code> <a href="https://github.com/ActivityWatch/aw-server/pull/282">Key the query cache on query name and time zone offset</a></li>
+  <li><img src="https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-core/236?style=flat-square&label=" alt="state"/> <code>aw-core</code> <a href="https://github.com/ActivityWatch/aw-core/pull/236">Reject category names that aren't lists of strings</a></li>
+  <li><img src="https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-core/237?style=flat-square&label=" alt="state"/> <code>aw-core</code> <a href="https://github.com/ActivityWatch/aw-core/pull/237">Make Event.__ne__ consistent with __eq__</a></li>
+  <li><img src="https://img.shields.io/github/pulls/detail/state/ActivityWatch/aw-qt/180?style=flat-square&label=" alt="state"/> <code>aw-qt</code> <a href="https://github.com/ActivityWatch/aw-qt/pull/180">Kill a module that ignores the stop signal, so Quit can't hang</a></li>
+</ul>
+</details>
 
 ---
 
