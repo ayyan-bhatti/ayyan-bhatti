@@ -39,9 +39,9 @@
 ### 🏆 Highlights
 
 - ✅ **3 merged PRs** in widely used Python tools: pylint, pipenv (PyPA) and khal
-- 🔍 **17 merged or in-review PRs** across 7 open-source projects, each with regression tests
+- 🔍 **18 merged or in-review PRs** across 8 open-source projects, each with regression tests
 - 👍 **3 PRs approved** in review at ActivityWatch, one after a requested follow-up change
-- 🏢 PRs in review at **LibCST** (Meta/Instagram) with Meta's CLA signed, plus **hatch** (PyPA) and **moto**
+- 🏢 PRs in review at **Vanilla Framework** (Canonical), **LibCST** (Meta/Instagram), **hatch** (PyPA) and **moto**
 
 <p>
   <a href="https://github.com/ayyan-bhatti?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="64" alt="Pull Shark achievement"/></a>
@@ -66,6 +66,7 @@ Every PR fixes a reported bug and ships with regression tests. Status badges upd
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| [**Vanilla Framework**](https://github.com/canonical/vanilla-framework) (Canonical) ![stars](https://img.shields.io/github/stars/canonical/vanilla-framework?style=flat-square&label=%E2%98%85) | [Mark up logo blocks as lists for screen readers (WCAG 1.3.1)](https://github.com/canonical/vanilla-framework/pull/5912) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/vanilla-framework/5912?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Fix scope of decorators and parameter defaults of generic functions](https://github.com/Instagram/LibCST/pull/1507) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1507?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Treat `match` pattern captures as assignments in scope analysis](https://github.com/Instagram/LibCST/pull/1517) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1517?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Compare identifiers after NFKC normalization in scope analysis](https://github.com/Instagram/LibCST/pull/1518) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1518?style=flat-square&label=) |
