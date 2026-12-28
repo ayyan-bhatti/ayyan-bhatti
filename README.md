@@ -39,9 +39,9 @@
 ### 🏆 Highlights
 
 - ✅ **8 merged PRs**: pylint, pipenv (PyPA), khal, and 5 in ActivityWatch
-- 🔍 **19 merged or in-review PRs** across 8 open-source projects, most with regression tests
+- 🔍 **22 merged or in-review PRs** across 9 open-source projects, most with regression tests
 - 🤝 **5 PRs merged at ActivityWatch** across its web UI and core library, with 3 more in review
-- 🏢 PRs in review at **Vanilla Framework** (Canonical), **LibCST** (Meta/Instagram), **hatch** (PyPA) and **moto**
+- 🏢 PRs in review at **MAAS** and **Vanilla Framework** (Canonical), **LibCST** (Meta/Instagram), **hatch** (PyPA) and **moto**
 
 <p>
   <a href="https://github.com/ayyan-bhatti?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="64" alt="Pull Shark achievement"/></a>
@@ -69,6 +69,9 @@ Each PR addresses a reported issue, and most ship with regression tests. Status 
 | --- | --- | --- |
 | [**Vanilla Framework**](https://github.com/canonical/vanilla-framework) (Canonical) ![stars](https://img.shields.io/github/stars/canonical/vanilla-framework?style=flat-square&label=%E2%98%85) | [Mark up logo blocks as lists for screen readers (WCAG 1.3.1)](https://github.com/canonical/vanilla-framework/pull/5912) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/vanilla-framework/5912?style=flat-square&label=) |
 | [**Vanilla Framework**](https://github.com/canonical/vanilla-framework) (Canonical) | [Keep dark-theme inputs dark when Chrome autofills them](https://github.com/canonical/vanilla-framework/pull/5913) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/vanilla-framework/5913?style=flat-square&label=) |
+| [**MAAS UI**](https://github.com/canonical/maas-ui) (Canonical) ![stars](https://img.shields.io/github/stars/canonical/maas-ui?style=flat-square&label=%E2%98%85) | [List every resource pool and zone in pickers, not only the API's first page of 20](https://github.com/canonical/maas-ui/pull/6284) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/maas-ui/6284?style=flat-square&label=) |
+| [**MAAS UI**](https://github.com/canonical/maas-ui) (Canonical) | [Warn before power settings changes that apply to every machine on a shared BMC](https://github.com/canonical/maas-ui/pull/6285) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/maas-ui/6285?style=flat-square&label=) |
+| [**MAAS UI**](https://github.com/canonical/maas-ui) (Canonical) | [List every SSH key and group, and load statistics for every table row](https://github.com/canonical/maas-ui/pull/6286) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/maas-ui/6286?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Fix scope of decorators and parameter defaults of generic functions](https://github.com/Instagram/LibCST/pull/1507) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1507?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Treat `match` pattern captures as assignments in scope analysis](https://github.com/Instagram/LibCST/pull/1517) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1517?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Compare identifiers after NFKC normalization in scope analysis](https://github.com/Instagram/LibCST/pull/1518) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1518?style=flat-square&label=) |
