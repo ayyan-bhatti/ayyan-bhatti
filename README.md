@@ -19,7 +19,7 @@
 ### 🚀 About Me
 
 - 💻 1+ year shipping React.js / Next.js interfaces backed by Node.js & Python APIs across MongoDB, MySQL and Supabase
-- 🐍 Merged bug fixes in **pylint**, **pipenv** (PyPA) and **khal**, with PRs in review at **LibCST** (Meta/Instagram), **hatch** (PyPA), **moto** and **ActivityWatch**
+- 🐍 Merged bug fixes in **pylint**, **pipenv** (PyPA) and **khal**, plus 8 merged at **ActivityWatch**, and PRs in review at **LibCST** (Meta/Instagram) and **hatch** (PyPA)
 - 📈 Built automation pipelines that cut manual client processing by 40%
 - 🎨 I like giving products a cinematic edge with WebGL, Three.js and GSAP-driven motion when the product calls for it
 - 🌱 Pursuing a BS in Software Engineering at FAST NUCES, Faisalabad
@@ -38,10 +38,10 @@
 
 ### 🏆 Highlights
 
-- ✅ **8 merged PRs**: pylint, pipenv (PyPA), khal, and 5 in ActivityWatch
-- 🔍 **25 merged or in-review PRs** across 10 open-source projects, most with regression tests
-- 🤝 **5 PRs merged at ActivityWatch** across its web UI and core library, with 3 more in review
-- 🏢 PRs in review at **MAAS** and **Vanilla Framework** (Canonical), **LibCST** (Meta/Instagram), **hatch** (PyPA) and **moto**
+- ✅ **11 merged PRs**: pylint, pipenv (PyPA), khal, and 8 in ActivityWatch
+- 🔍 **23 merged or in-review PRs** across 9 open-source projects, most with regression tests
+- 🤝 **8 PRs merged at ActivityWatch** across its web UI, server, core library and tray app
+- 🏢 PRs in review at **MAAS** and **Vanilla Framework** (Canonical), **LibCST** (Meta/Instagram) and **hatch** (PyPA)
 
 <p>
   <a href="https://github.com/ayyan-bhatti?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="64" alt="Pull Shark achievement"/></a>
@@ -61,7 +61,7 @@ Each PR addresses a reported issue, and most ship with regression tests. Status 
 | [**pylint**](https://github.com/pylint-dev/pylint) ![stars](https://img.shields.io/github/stars/pylint-dev/pylint?style=flat-square&label=%E2%98%85) | [Fix `bad-dunder-name` false positives for `__prepare__`, `__mro_entries__`, `__buffer__` and more](https://github.com/pylint-dev/pylint/pull/11793) | ![state](https://img.shields.io/github/pulls/detail/state/pylint-dev/pylint/11793?style=flat-square&label=) |
 | [**pipenv**](https://github.com/pypa/pipenv) ![stars](https://img.shields.io/github/stars/pypa/pipenv?style=flat-square&label=%E2%98%85) | [Verify locked hashes of local wheels on `install --deploy`](https://github.com/pypa/pipenv/pull/6927) | ![state](https://img.shields.io/github/pulls/detail/state/pypa/pipenv/6927?style=flat-square&label=) |
 | [**khal**](https://github.com/pimutils/khal) ![stars](https://img.shields.io/github/stars/pimutils/khal?style=flat-square&label=%E2%98%85) | [Default `datetimeformat` to `dateformat` and `timeformat`](https://github.com/pimutils/khal/pull/1502) | ![state](https://img.shields.io/github/pulls/detail/state/pimutils/khal/1502?style=flat-square&label=) |
-| [**ActivityWatch**](https://github.com/ActivityWatch/activitywatch) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | 8 fixes and features across the web UI, server, core library and tray app (list below) | ![merged](https://img.shields.io/badge/5_merged-8957E5?style=flat-square) ![in review](https://img.shields.io/badge/3_in_review-2EA44F?style=flat-square) |
+| [**ActivityWatch**](https://github.com/ActivityWatch/activitywatch) ![stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=flat-square&label=%E2%98%85) | 8 fixes and features across the web UI, server, core library and tray app (list below) | ![merged](https://img.shields.io/badge/8_merged-8957E5?style=flat-square) |
 
 **In review**
 
@@ -79,8 +79,6 @@ Each PR addresses a reported issue, and most ship with regression tests. Status 
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Treat `match` pattern captures as assignments in scope analysis](https://github.com/Instagram/LibCST/pull/1517) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1517?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Compare identifiers after NFKC normalization in scope analysis](https://github.com/Instagram/LibCST/pull/1518) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1518?style=flat-square&label=) |
 | [**hatch**](https://github.com/pypa/hatch) ![stars](https://img.shields.io/github/stars/pypa/hatch?style=flat-square&label=%E2%98%85) | [Re-sync locked environments after their lock file changes](https://github.com/pypa/hatch/pull/2532) | ![state](https://img.shields.io/github/pulls/detail/state/pypa/hatch/2532?style=flat-square&label=) |
-| [**moto**](https://github.com/getmoto/moto) ![stars](https://img.shields.io/github/stars/getmoto/moto?style=flat-square&label=%E2%98%85) | [ECS: sort and pagination in `list_task_definitions()`](https://github.com/getmoto/moto/pull/10702) | ![state](https://img.shields.io/github/pulls/detail/state/getmoto/moto/10702?style=flat-square&label=) |
-| [**moto**](https://github.com/getmoto/moto) ![stars](https://img.shields.io/github/stars/getmoto/moto?style=flat-square&label=%E2%98%85) | [SecretsManager: `IncludeDeprecated` and pagination in `list_secret_version_ids()`](https://github.com/getmoto/moto/pull/10703) | ![state](https://img.shields.io/github/pulls/detail/state/getmoto/moto/10703?style=flat-square&label=) |
 
 <details>
 <summary><b>ActivityWatch PRs</b></summary>
