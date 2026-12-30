@@ -39,7 +39,7 @@
 ### 🏆 Highlights
 
 - ✅ **11 merged PRs**: pylint, pipenv (PyPA), khal, and 8 in ActivityWatch
-- 🔍 **23 merged or in-review PRs** across 9 open-source projects, most with regression tests
+- 🔍 **26 merged or in-review PRs** across 9 open-source projects, most with regression tests
 - 🤝 **8 PRs merged at ActivityWatch** across its web UI, server, core library and tray app
 - 🏢 PRs in review at **MAAS** and **Vanilla Framework** (Canonical), **LibCST** (Meta/Instagram) and **hatch** (PyPA)
 
@@ -75,6 +75,9 @@ Each PR addresses a reported issue, and most ship with regression tests. Status 
 | [**MAAS UI**](https://github.com/canonical/maas-ui) (Canonical) | [Keep checked network interfaces in step with the selection, so Create bond works after a bond is removed](https://github.com/canonical/maas-ui/pull/6287) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/maas-ui/6287?style=flat-square&label=) |
 | [**MAAS UI**](https://github.com/canonical/maas-ui) (Canonical) | [Only offer hardware sync for Linux deploys, which the backend otherwise rejects](https://github.com/canonical/maas-ui/pull/6288) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/maas-ui/6288?style=flat-square&label=) |
 | [**MAAS**](https://github.com/canonical/maas) (Canonical, Python backend) ![stars](https://img.shields.io/github/stars/canonical/maas?style=flat-square&label=%E2%98%85) | [Stop one invalid machine from aborting a bulk deploy, and report which machine failed](https://github.com/canonical/maas/pull/1014) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/maas/1014?style=flat-square&label=) |
+| [**MAAS**](https://github.com/canonical/maas) (Canonical) | [Keep deploy-mode and power-type columns in the machine list from going blank after live updates](https://github.com/canonical/maas/pull/1015) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/maas/1015?style=flat-square&label=) |
+| [**MAAS**](https://github.com/canonical/maas) (Canonical) | [Accept package repository URLs with a port or an IPv6 host](https://github.com/canonical/maas/pull/1016) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/maas/1016?style=flat-square&label=) |
+| [**MAAS**](https://github.com/canonical/maas) (Canonical) | [Return a clear 400, not a 500, when an IPMI machine is created without an architecture](https://github.com/canonical/maas/pull/1017) | ![state](https://img.shields.io/github/pulls/detail/state/canonical/maas/1017?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Fix scope of decorators and parameter defaults of generic functions](https://github.com/Instagram/LibCST/pull/1507) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1507?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Treat `match` pattern captures as assignments in scope analysis](https://github.com/Instagram/LibCST/pull/1517) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1517?style=flat-square&label=) |
 | [**LibCST**](https://github.com/Instagram/LibCST) ![stars](https://img.shields.io/github/stars/Instagram/LibCST?style=flat-square&label=%E2%98%85) | [Compare identifiers after NFKC normalization in scope analysis](https://github.com/Instagram/LibCST/pull/1518) | ![state](https://img.shields.io/github/pulls/detail/state/Instagram/LibCST/1518?style=flat-square&label=) |
